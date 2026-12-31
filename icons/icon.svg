@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1B2745"/>
+  <circle cx="256" cy="446" r="13.5" fill="#E8A126"/>
+  <circle cx="212.2" cy="440.9" r="13.5" fill="#E8A126"/>
+  <circle cx="170.7" cy="425.8" r="13.5" fill="#E8A126"/>
+  <circle cx="133.9" cy="401.5" r="13.5" fill="#E8A126"/>
+  <circle cx="103.6" cy="369.5" r="13.5" fill="#E8A126"/>
+  <circle cx="81.5" cy="331.3" r="13.5" fill="#E8A126"/>
+  <circle cx="68.9" cy="289" r="13.5" fill="#E8A126"/>
+  <circle cx="66.3" cy="245" r="13.5" fill="#E8A126"/>
+  <circle cx="74" cy="201.5" r="13.5" fill="#E8A126"/>
+  <circle cx="91.5" cy="161" r="13.5" fill="#E8A126"/>
+  <circle cx="117.8" cy="125.6" r="13.5" fill="#E8A126"/>
+  <circle cx="151.6" cy="97.3" r="13.5" fill="#E8A126"/>
+  <circle cx="191" cy="77.5" r="13.5" fill="#E8A126"/>
+  <circle cx="233.9" cy="67.3" r="13.5" fill="#E8A126"/>
+  <circle cx="278.1" cy="67.3" r="13.5" fill="#E8A126"/>
+  <circle cx="321" cy="77.5" r="13.5" fill="#E8A126"/>
+  <circle cx="360.4" cy="97.3" r="13.5" fill="#E8A126"/>
+  <circle cx="394.2" cy="125.6" r="13.5" fill="#E8A126"/>
+  <circle cx="420.5" cy="161" r="13.5" fill="#E8A126"/>
+  <circle cx="438" cy="201.5" r="9.5" fill="#6F80AA"/>
+  <circle cx="445.7" cy="245" r="9.5" fill="#6F80AA"/>
+  <circle cx="443.1" cy="289" r="9.5" fill="#6F80AA"/>
+  <circle cx="430.5" cy="331.3" r="9.5" fill="#6F80AA"/>
+  <circle cx="408.4" cy="369.5" r="9.5" fill="#6F80AA"/>
+  <circle cx="378.1" cy="401.5" r="9.5" fill="#6F80AA"/>
+  <circle cx="341.3" cy="425.8" r="9.5" fill="#6F80AA"/>
+  <circle cx="299.8" cy="440.9" r="9.5" fill="#6F80AA"/>
+  <g transform="translate(256 250) scale(.86) translate(-256 -245)">
+  <g fill="#E8A126">
+  <rect x="213" y="187.5" width="86" height="8.2"/>
+  <rect x="217.7" y="177" width="76.6" height="8.2"/>
+  <rect x="222.4" y="166.5" width="67.2" height="8.2"/>
+  <rect x="227.1" y="156" width="57.8" height="8.2"/>
+  <rect x="231.8" y="145.5" width="48.4" height="8.2"/>
+  <rect x="236.5" y="135" width="39" height="8.2"/>
+  <rect x="241.2" y="124.5" width="29.6" height="8.2"/>
+  <rect x="248" y="112" width="16" height="16"/>
+  <path d="M226,115C234,104 246,101 251,100C246,95 248,89 252,84C254.600,81 255.500,76 256,70C256.500,76 257.400,81 260,84C264,89 266,95 261,100C266,101 278,104 286,115Z"/>
+  </g>
+  <path d="M130,352C130,298 178,268 256,268C334,268 382,298 382,352Z" fill="#F5F7FA"/>
+  <rect x="118" y="352" width="276" height="22" fill="#C3CEE3"/>
+  <rect x="118" y="352" width="276" height="6" fill="#F5F7FA"/>
+  <rect x="110" y="374" width="292" height="20" fill="#AEBBD6"/>
+  <rect x="110" y="374" width="292" height="6" fill="#F5F7FA"/>
+  <rect x="193" y="207" width="126" height="68" fill="#FBF3E2"/>
+  <rect x="186" y="270" width="140" height="7" fill="#C3CEE3"/>
+  <rect x="184" y="198" width="144" height="11" fill="#E8A126"/>
+  <g transform="translate(256 240) scale(2.36)">
+    <path d="M4,1.7C6.8,-.4 9.2,-1.2 12.6,-.9C16,-.6 18.6,-.8 21.8,.1C19,4 16,5.7 12.6,5.6C9.4,5.5 6.600,4 4,1.7Z" fill="#fff" stroke="#1B2745" stroke-width=".8"/><path d="M9,-.2A3.700,3.700 0 1 0 16.200,-.2Z" fill="#2F6DB5"/><path d="M3.2,2.200C6.6,-1.2 9.2,-2.4 12.6,-2.2C16,-2 18.8,-1.8 22.6,.5C18.6,.7 16,.6 12.6,.4C9.2,.2 6.8,.8 3.2,2.200Z" fill="#1B2745"/><path d="M4.2,-6.600C8.4,-10.400 16.8,-10.500 21.6,-6C16.600,-8.600 8.800,-8.800 4.200,-6.600Z" fill="#1B2745"/>
+    <g transform="scale(-1 1)"><path d="M4,1.7C6.8,-.4 9.2,-1.2 12.6,-.9C16,-.6 18.6,-.8 21.8,.1C19,4 16,5.7 12.6,5.6C9.4,5.5 6.600,4 4,1.7Z" fill="#fff" stroke="#1B2745" stroke-width=".8"/><path d="M9,-.2A3.700,3.700 0 1 0 16.200,-.2Z" fill="#2F6DB5"/><path d="M3.2,2.200C6.6,-1.2 9.2,-2.4 12.6,-2.2C16,-2 18.8,-1.8 22.6,.5C18.6,.7 16,.6 12.6,.4C9.2,.2 6.8,.8 3.2,2.200Z" fill="#1B2745"/><path d="M4.2,-6.600C8.4,-10.400 16.8,-10.500 21.6,-6C16.600,-8.600 8.800,-8.800 4.200,-6.600Z" fill="#1B2745"/></g>
+    <path d="M.4,5.9A1.300,1.300 0 1 1 1.400,4.500C1.600,7.200 -1.300,7.800 -.9,9.900C-.7,11 0,11.700 .9,12.200" fill="none" stroke="#1B2745" stroke-width="1.200" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>
